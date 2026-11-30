@@ -92,6 +92,25 @@
 .tools-foot{margin-top:22px;display:flex;gap:22px;flex-wrap:wrap;color:var(--tx2);font-size:14px}
 .tools-foot span{display:inline-flex;align-items:center;gap:8px}
 
+/* swarm (beta) */
+.tag-beta{background:linear-gradient(135deg,#f2639c,#9e7cff);color:#fff;font-weight:600;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),0 6px 18px -8px rgba(242,99,156,.85)}
+.tgrid .tg.tg-swarm{grid-column:1/-1;isolation:isolate;border-color:transparent;background:linear-gradient(#0d0e10,#0d0e10) padding-box,linear-gradient(120deg,rgba(242,99,156,.6),rgba(158,124,255,.45) 40%,rgba(255,255,255,.07) 75%) border-box}
+.tg-swarm::after{content:"";position:absolute;z-index:-1;right:-90px;top:-140px;width:360px;height:360px;border-radius:50%;background:radial-gradient(closest-side,rgba(242,99,156,.14),transparent);pointer-events:none}
+.tg-swarm .tg-note{margin:-4px 0 14px;max-width:860px;color:var(--tx2);font-size:14.5px;line-height:1.6}
+.tg-swarm .tg-note a{color:var(--lime);white-space:nowrap;border-bottom:1px solid rgba(198,248,44,.35);transition:border-color .2s}
+.tg-swarm .tg-note a:hover{border-bottom-color:var(--lime)}
+.tg-swarm .tl{display:grid;grid-template-columns:1fr 1fr;gap:2px 28px}
+.eyebrow .tag-beta{font-size:11px}
+#swarm .steps3{margin-top:0}
+.swarm-note{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.swarm-note>div{padding:28px 30px;border-radius:var(--r-lg);border:1px solid var(--line);background:var(--card)}
+.swarm-note>div:last-child{border-color:rgba(242,99,156,.35);background:linear-gradient(160deg,rgba(242,99,156,.09),rgba(158,124,255,.05) 55%,var(--card))}
+.swarm-note b{display:block;font-family:var(--f-display);font-size:19px;font-weight:600;letter-spacing:-.02em}
+.swarm-note p{margin-top:10px;color:var(--tx2);font-size:15.5px;line-height:1.6}
+@media (max-width:760px){
+  .tg-swarm .tl,.swarm-note{grid-template-columns:1fr}
+}
+
 /* ===== CONTROL: PASS BUILDER ===== */
 .ctrl{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center}
 .bld{display:grid;gap:22px}
