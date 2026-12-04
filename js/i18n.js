@@ -118,7 +118,7 @@
     "fq.3": "Which AI will work?", "fa.3": "Any client with MCP support: Claude, ChatGPT, Notion, Cursor, Codex, Claude Code and others. Not all of them are tested yet.",
     "fq.4": "Do I need a GitHub account?", "fa.4": "No. The Download button takes the file from the GitHub release, no sign-in needed.",
     "fq.5": "How much does it cost?", "fa.5": "Nothing. Open source, MIT-0 license. ngrok, Tailscale or Cloudflare have their own terms if you use them.",
-    "fq.6": "Where does my data go?", "fa.6": "The app runs on your PC and the project has no server of its own. What the AI reads goes to the AI service you use, under its rules. That's why it pays to limit the pass to the folder you need.",
+    "fq.6": "Where does my data go?", "fa.6": "The app runs on your PC. Your files, commands and AI chats never pass through the project's servers. What the AI reads goes to the AI service you use, under its rules. That's why it pays to limit the pass to the folder you need.",
     "fq.7": "Does it work on Mac or Linux?", "fa.7": "Not yet. Version 0.6.0 is for Windows 10 and 11 (x64).",
     "fq.8": "Can I connect several computers?", "fa.8": "Yes. Install the app on each PC and add each one to your AI client as a separate MCP server. A pass for one PC doesn't work on another.",
     "fq.9": "How do I remove everything?", "fa.9": "Settings → Uninstall. The app stops connections and deletes the install folder with all tokens and logs, the Start Menu shortcut and autostart.",
