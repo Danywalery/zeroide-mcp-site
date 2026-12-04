@@ -237,13 +237,13 @@
 .dl .specs{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
 .dl .specs li{display:flex;gap:10px;font-size:14.5px;color:var(--tx2)}
 .dl .specs li::before{content:"";flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:var(--lime)}
-.dl-r{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+.dl-r{display:flex;flex-direction:column;align-items:stretch;gap:14px;min-width:0}
 .dl-r .btn{width:100%}
 .dl-links{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;font-size:13.5px;color:var(--tx3)}
 .dl-links a{text-decoration:underline;text-decoration-color:rgba(255,255,255,.2);text-underline-offset:3px}
 .dl-links a:hover{color:var(--lime)}
 .hash{display:flex;align-items:center;gap:10px;padding:10px 10px 10px 14px;border-radius:12px;border:1px solid var(--line);background:#07080a;font-family:var(--f-mono);font-size:12px;color:var(--tx2)}
-.hash code{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hash code{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .hash button{padding:6px 10px;border-radius:8px;background:rgba(255,255,255,.07);font-size:12px;font-family:var(--f-body);font-weight:600}
 .hash button:hover{background:rgba(255,255,255,.12)}
 .imore{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
